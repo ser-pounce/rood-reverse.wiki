@@ -34,7 +34,7 @@ int vs_battle_script_<opcode>_<name>(u_char* script, short slot);
 ```
 
 - `script` points at the opcode and following operands.
-- `slot` is the script slot that is running the opcode (see below), ost handlers ignore it.
+- `slot` is the script slot that is running the opcode (see below), most handlers ignore it.
 
 The return value tells the interpreter what to do next:
 
