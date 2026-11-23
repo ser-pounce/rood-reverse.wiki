@@ -612,7 +612,7 @@ Black (0, 0, 0) restores the colour taken from the map lighting at the actor's p
 |---|---|
 | 1 | comparison in the high nibble (flagComparison*), bits 6-9 of the flag id in the low nibble |
 | 2 | bits 0-5 of the flag id in bits 2-7 |
-| 3 | value to compare with (signed) |
+| 3 | value to compare with (unsigned) |
 | 4-5 | offset from this opcode to jump to if the comparison is false |
 
 #### 0x41 `jumpFwdUnlessFlag`
